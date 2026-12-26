@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f8fafc">
+<meta name="description" content="بوابة اتحاد طلبة كلية طب وجراحة الفم والأسنان، جامعة طرابلس">
+<title>اتحاد طلبة طب الأسنان — جامعة طرابلس</title>
+<link rel="stylesheet" href="/static/styles.css">
+<script defer src="/static/app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+<header class="header">
+  <div class="header-inner">
+    <button id="homeBrand" class="brand" type="button">
+      <span class="brand-logo-wrap"><img class="brand-logo" src="/assets/uot_logo.png" alt="" width="44" height="44"></span>
+      <span class="brand-text"><strong>اتحاد طلبة طب الأسنان</strong><small>جامعة طرابلس</small></span>
+    </button>
+    <div class="header-actions">
+      <button id="themeBtn" type="button" class="icon-button" aria-label="تبديل المظهر" title="تبديل المظهر"><span class="theme-placeholder" aria-hidden="true">☾</span></button>
+      <button id="notificationsBtn" type="button" class="icon-button" aria-label="الإشعارات" title="الإشعارات" hidden><span id="bellIcon"></span><span id="notificationCount" class="notification-count" hidden></span></button>
+      <button id="headerAccount" type="button" class="header-account" aria-label="حسابي" title="حسابي"></button>
+    </div>
+  </div>
+  <div id="loadingBar" class="loading-bar" hidden aria-hidden="true"></div>
+</header>
+<div class="app-shell">
+  <nav id="nav" aria-label="التنقل الرئيسي" class="navigation"></nav>
+  <main class="layout" id="main" tabindex="-1">
+    <section id="content" aria-live="polite" aria-busy="true">
+      <div class="startup" role="status">
+        <div class="startup-logo"><img src="/assets/uot_logo.png" alt="" width="72" height="72"></div>
+        <div class="startup-loader" aria-hidden="true"><span></span><span></span><span></span></div>
+        <p>جاري تحميل البوابة…</p>
+      </div>
+    </section>
+  </main>
+</div>
+<div id="toast" role="status" aria-live="polite" hidden><span id="toastIcon"></span><span id="toastText"></span></div>
+<noscript>يجب تفعيل JavaScript لتشغيل البوابة.</noscript>
+</body>
+</html>
