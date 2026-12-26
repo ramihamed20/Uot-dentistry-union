@@ -308,3 +308,10 @@ a { color: var(--primary); }
 @media(prefers-reduced-motion: reduce) {
   *,*::before,*::after { animation-duration: .01ms!important; transition-duration: .01ms!important; animation-iteration-count: 1!important; scroll-behavior: auto!important; }
 }
+
+/* Keep the keyboard-only skip link outside visual captures until focused. */
+.skip-link:not(:focus) { clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; padding: 0; }
+.skip-link:focus { clip-path: none; width: auto; height: auto; overflow: visible; padding: 10px; }
+.poll .poll-option:disabled { opacity: 1; cursor: default; }
+.page-enter .hero-photo { animation: hero-reveal .72s var(--ease) both; }
+@keyframes hero-reveal { from { transform: scale(1.035); } to { transform: scale(1); } }
