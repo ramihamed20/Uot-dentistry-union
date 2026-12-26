@@ -1,0 +1,10 @@
+.git
+.env
+.env.*
+*.sqlite3
+*.sqlite3-*
+**/__pycache__
+**/*.pyc
+original.html
+tests
+production/tests

@@ -1,4 +1,10 @@
+.env
+.env.*
+!.env.example
+*.sqlite3
+*.sqlite3-*
+__pycache__/
+*.pyc
 .DS_Store
-Thumbs.db
-.vercel
-node_modules/
+venv/
+.venv/
