@@ -34,3 +34,19 @@ jobs:
         env:
           TEST_DATABASE_URL: postgresql://union:ci-test-only@127.0.0.1:5432/union_test
       - run: node --check production/web/app.js && node --test tests/core.test.cjs
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r production/requirements.txt playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: python production/tests/browser_smoke.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: union-responsive-previews
+          path: ui-screenshots/
+          if-no-files-found: ignore
